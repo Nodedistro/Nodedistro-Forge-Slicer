@@ -1,0 +1,41 @@
+{
+	"name": "Nodedistro",
+	"version": "02.04.00.00",
+	"force_update": "0",
+	"description": "Nodedistro printers",
+	"machine_model_list": [
+		{
+			"name": "Nodedistro Forge One",
+			"sub_path": "machine/Nodedistro Forge One.json"
+		}
+	],
+	"process_list": [
+		{
+			"name": "fdm_process_common",
+			"sub_path": "process/fdm_process_common.json"
+		},
+		{
+			"name": "fdm_process_klipper_common",
+			"sub_path": "process/fdm_process_klipper_common.json"
+		},
+		{
+			"name": "0.20mm Standard @Forge One",
+			"sub_path": "process/0.20mm Standard @Forge One.json"
+		}
+	],
+	"filament_list": [],
+	"machine_list": [
+		{
+			"name": "fdm_machine_common",
+			"sub_path": "machine/fdm_machine_common.json"
+		},
+		{
+			"name": "fdm_klipper_common",
+			"sub_path": "machine/fdm_klipper_common.json"
+		},
+		{
+			"name": "Nodedistro Forge One 0.4 nozzle",
+			"sub_path": "machine/Nodedistro Forge One 0.4 nozzle.json"
+		}
+	]
+}

@@ -2748,7 +2748,8 @@ void GUI_App::init_webview_runtime()
 void GUI_App::init_app_config()
 {
 	// Profiles for the alpha are stored into the PrusaSlicer-alpha directory to not mix with the current release.
-    SetAppName(SLIC3R_APP_KEY);
+    // Own settings folder, so this build never shares profiles with an OrcaSlicer install.
+    SetAppName("NodedistroForgeSlicer");
 //	SetAppName(SLIC3R_APP_KEY "-alpha");
 //  SetAppName(SLIC3R_APP_KEY "-beta");
 //	SetAppDisplayName(SLIC3R_APP_NAME);
@@ -3564,7 +3565,7 @@ bool GUI_App::on_init_inner()
         art.palette.background          = StateColor::darkModeColorFor(wxColour("#FFFFFF"));
         art.palette.text                = StateColor::darkModeColorFor(wxColour("#6B6A6A"));
         art.palette.progress_background = StateColor::darkModeColorFor(wxColour("#DFDFDF"));
-        art.palette.progress            = StateColor::darkModeColorFor(wxColour("#009688"));
+        art.palette.progress            = StateColor::darkModeColorFor(wxColour("#D45D12"));
         art.version_text                = wxString::FromUTF8(GUI_App::format_display_version());
         art.action_text                 = _L("Loading configuration") + dots;
         art.version_font                = Label::Body_16;
@@ -4862,7 +4863,7 @@ void GUI_App::UpdateDarkUI(wxWindow* window, bool highlited/* = false*/, bool ju
         auto orig_col = window->GetBackgroundColour();
         auto bg_col = StateColor::darkModeColorFor(orig_col);
         // there are cases where the background color of an item is bright, specifically:
-        // * the background color of a button: #009688  -- 73
+        // * the background color of a button: #D45D12  -- 73
         if (bg_col != orig_col) {
             window->SetBackgroundColour(bg_col);
         }
@@ -6722,6 +6723,10 @@ void maybe_attach_updater_signature(Http& http, const std::string& canonical_que
 
 void GUI_App::check_new_version_sf(int by_user)
 {
+    // This build has no update feed of its own.
+    if (app_config->version_check_url().empty())
+        return;
+
 #ifdef __APPLE__
     // Sparkle runs the check and the install on macOS. The automatic call only schedules
     // its checks; Help > Check for Updates and a channel change check now.

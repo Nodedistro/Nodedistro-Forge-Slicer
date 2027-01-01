@@ -1,0 +1,12 @@
+{
+	"type": "machine_model",
+	"name": "Nodedistro Forge One",
+	"model_id": "nodedistro-nodedistro-forge-one",
+	"nozzle_diameter": "0.4",
+	"machine_tech": "FFF",
+	"family": "Nodedistro",
+	"bed_model": "",
+	"bed_texture": "",
+	"hotend_model": "",
+	"default_materials": "Generic PLA @System;Generic PETG @System;Generic PC @System"
+}

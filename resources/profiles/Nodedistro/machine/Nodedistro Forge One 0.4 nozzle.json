@@ -1,0 +1,41 @@
+{
+	"type": "machine",
+	"name": "Nodedistro Forge One 0.4 nozzle",
+	"inherits": "fdm_klipper_common",
+	"from": "system",
+	"setting_id": "SsJZvoi0kkh3FNfu",
+	"instantiation": "true",
+	"default_nozzle_volume_type": [
+		"Standard"
+	],
+	"extruder_type": [
+		"Direct Drive"
+	],
+	"extruder_variant_list": [
+		"Direct Drive Standard,Direct Drive High Flow,Direct Drive Extra High Flow"
+	],
+	"printer_extruder_id": [
+		"1",
+		"1",
+		"1"
+	],
+	"printer_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow"
+	],
+	"printer_model": "Nodedistro Forge One",
+	"nozzle_diameter": [
+		"0.4"
+	],
+	"printer_variant": "0.4",
+	"printable_area": [
+		"0x0",
+		"520x0",
+		"520x500",
+		"0x500"
+	],
+	"printable_height": "500",
+	"machine_start_gcode": "; Forge One start\nM140 S[bed_temperature_initial_layer_single]\nG90\nG28\nM190 S[bed_temperature_initial_layer_single]\nM109 S[nozzle_temperature_initial_layer]\n; purge line near the front left corner\nM83\nG92 E0\nG1 Z5 F600\nG1 X5 Y20 F6000\nG1 Z0.3 F600\nG1 Y170 E10 F1200\nG92 E0\nG1 Z2 F600",
+	"machine_end_gcode": "; Forge One end\nG91\nG1 E-2 F1800\nG90\nG1 Z{min(max_layer_z + 10, 500)} F600\nG1 X10 Y490 F6000\nTURN_OFF_HEATERS\nM107\nM84"
+}

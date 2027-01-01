@@ -1,3 +1,14 @@
+# Nodedistro Forge Slicer
+
+The slicer for the Nodedistro Forge One. This is a modified version of
+[OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer), changed by Nodedistro in December 2026
+(name, logo, colours, Forge One printer profile, official update checks turned off).
+It is not affiliated with or endorsed by the OrcaSlicer project.
+
+Licensed under the [GNU AGPL v3](LICENSE.txt), like OrcaSlicer. The original README follows.
+
+---
+
 <div align="center">
 
 <picture>

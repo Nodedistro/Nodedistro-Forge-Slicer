@@ -63,8 +63,8 @@ using namespace nlohmann;
 
 namespace Slic3r {
 
-static const std::string VERSION_CHECK_URL = "https://check-version.orcaslicer.com/latest";
-static const std::string PROFILE_UPDATE_URL = "https://check-version.orcaslicer.com/profile";
+static const std::string VERSION_CHECK_URL = ""; // no update feed yet
+static const std::string PROFILE_UPDATE_URL = ""; // profiles ship with the app
 
 constexpr const char* CONFIG_ORCA_UPDATER_URL = "orca_updater_url";
 

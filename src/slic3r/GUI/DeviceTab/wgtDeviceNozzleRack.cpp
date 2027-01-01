@@ -66,7 +66,7 @@
 #define L_RAW_B_STR _L("Row B")
 
 static wxColour s_gray_clr("#B0B0B0");
-static wxColour s_hgreen_clr("#009688"); // Orca: accent green
+static wxColour s_hgreen_clr("#D45D12"); // Orca: accent green
 static wxColour s_red_clr("#D01B1B");
 
 // Orca: StateColor lacks these grey constants, so mirror the values here.
@@ -830,7 +830,7 @@ void wgtDeviceRackFilament::Render(wxDC& dc)
     const wxColour dryer_bg  = dark ? wxColour("#38383E") : wxColour("#E4E4E4");
     const wxColour empty_clr("#C8C8C8");
     const wxColour feed_off("#D0D0D0");
-    const wxColour teal("#009688");
+    const wxColour teal("#D45D12");
 
     const int count = (int) m_pos.size();
     if (count == 0) {

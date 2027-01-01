@@ -252,18 +252,18 @@ ModeSwitchButton::ModeSwitchButton(wxWindow* parent, wxWindowID id)
     border_color = StateColor(
         std::make_pair(wxColour("#D9D9D9"), (int) StateColor::Disabled),
         std::make_pair(wxColour("#D9D9D9"), (int) StateColor::Hovered | ~StateColor::Focused),
-        std::make_pair(wxColour("#26A69A"), (int) StateColor::Focused),
+        std::make_pair(wxColour("#E8772E"), (int) StateColor::Focused),
         std::make_pair(wxColour("#D9D9D9"), (int) StateColor::Normal)
     );
     track_background = StateColor(
-        std::make_pair(wxColour("#009688"), (int) StateColor::Disabled),
-        std::make_pair(wxColour("#009688"), (int) StateColor::Normal)
+        std::make_pair(wxColour("#D45D12"), (int) StateColor::Disabled),
+        std::make_pair(wxColour("#D45D12"), (int) StateColor::Normal)
     );
     track_border = StateColor(
         std::make_pair(wxColour("#D9D9D9"), (int) StateColor::Disabled),
-        std::make_pair(wxColour("#009688"), (int) StateColor::Hovered | ~StateColor::Focused),
-        std::make_pair(wxColour("#26A69A"), (int) StateColor::Focused),
-        std::make_pair(wxColour("#009688"), (int) StateColor::Normal)
+        std::make_pair(wxColour("#D45D12"), (int) StateColor::Hovered | ~StateColor::Focused),
+        std::make_pair(wxColour("#E8772E"), (int) StateColor::Focused),
+        std::make_pair(wxColour("#D45D12"), (int) StateColor::Normal)
     );
     dot_active = StateColor(
         std::make_pair(wxColour("#FFFEFE"), (int) StateColor::Disabled),
@@ -569,7 +569,7 @@ void SwitchBoard::doRender(wxDC &dc)
     wxColour disabled_bg   = StateColor::darkModeColorFor(wxColour("#DFDFDF"));
     wxColour disabled_fg   = StateColor::darkModeColorFor(wxColour("#6B6A6A"));
     wxColour text_color    = StateColor::darkModeColorFor(wxColour("#363636"));
-    wxColour active_btn_bg = StateColor::darkModeColorFor(wxColour("#009688"));
+    wxColour active_btn_bg = StateColor::darkModeColorFor(wxColour("#D45D12"));
     wxColour active_btn_fg = wxColour("#FEFEFE");
 
     int border_w = FromDIP(1);
